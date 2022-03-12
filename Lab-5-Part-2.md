@@ -13,6 +13,7 @@
 * [INFO] Total time:  0.253 s
 * [INFO] Finished at: 2022-03-08T20:35:52-05:00
 * [INFO] ------------------------------------------------------------------------
+# Questions
 a. Build successful? Yes
 b. Path to compiled code? /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/target/classes
 c. There is one compiled source class and no compiled test classes. This is expected
@@ -39,6 +40,7 @@ c. There is one compiled source class and no compiled test classes. This is expe
 * [INFO] Total time:  0.966 s
 * [INFO] Finished at: 2022-03-08T20:43:34-05:00
 * [INFO] ------------------------------------------------------------------------
+# Questions
 4. There are no classes in the classes folder
 5. There are several new folders: generated-sources, maven-status, generated-test-sources, surface-reports
 6. The tests passed
