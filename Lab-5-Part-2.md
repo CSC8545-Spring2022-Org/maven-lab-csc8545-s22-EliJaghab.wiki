@@ -1,4 +1,4 @@
-* Maven Clean Log:
+## * Maven Clean Log:
 * [INFO] Scanning for projects...
 * [INFO] 
 * [INFO] ------------------------< edu.studio:maven-lab >------------------------
@@ -16,7 +16,7 @@
 a. Build successful? Yes
 b. Path to compiled code? /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/target/classes
 c. There is one compiled source class and no compiled test classes. This is expected
-d. Clean compile Logs:
+## * d. Clean compile Logs:
 * [INFO] Scanning for projects...
 * [INFO] 
 * [INFO] ------------------------< edu.studio:maven-lab >------------------------
