@@ -1,18 +1,18 @@
-Maven Clean Log:
-[INFO] Scanning for projects...
-[INFO] 
-[INFO] ------------------------< edu.studio:maven-lab >------------------------
-[INFO] Building maven-lab 0.0.1-SNAPSHOT
-[INFO] --------------------------------[ jar ]---------------------------------
-[INFO] 
-[INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-lab ---
-[INFO] Deleting /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/target
-[INFO] ------------------------------------------------------------------------
-[INFO] BUILD SUCCESS
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.253 s
-[INFO] Finished at: 2022-03-08T20:35:52-05:00
-[INFO] ------------------------------------------------------------------------
+* Maven Clean Log:
+* [INFO] Scanning for projects...
+* [INFO] 
+* [INFO] ------------------------< edu.studio:maven-lab >------------------------
+* [INFO] Building maven-lab 0.0.1-SNAPSHOT
+* [INFO] --------------------------------[ jar ]---------------------------------
+* [INFO] 
+* [INFO] --- maven-clean-plugin:2.5:clean (default-clean) @ maven-lab ---
+* [INFO] Deleting /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/target
+* [INFO] ------------------------------------------------------------------------
+* [INFO] BUILD SUCCESS
+* [INFO] ------------------------------------------------------------------------
+* [INFO] Total time:  0.253 s
+* [INFO] Finished at: 2022-03-08T20:35:52-05:00
+* [INFO] ------------------------------------------------------------------------
 a. Build successful? Yes
 b. Path to compiled code? /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/target/classes
 c. There is one compiled source class and no compiled test classes. This is expected
