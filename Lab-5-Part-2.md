@@ -70,4 +70,8 @@ Exception in thread "main" java.lang.UnsupportedClassVersionError: edu/studio/sa
 	at java.lang.ClassLoader.loadClass(ClassLoader.java:351)
 	at sun.launcher.LauncherHelper.checkAndLoadMain(LauncherHelper.java:601)
 
+I have reached out to Utsav to fix this
+
+8. In this lab, I learned how to build, clean and test a Maven project, what each of the commands performs and how it affects the file directory. 
+
 
