@@ -40,32 +40,32 @@ Checkstyle:checkstyle with true produced a violation report in the target folder
 ### Where are the results stored?
 The results are stored in the target folder
 
-# Part 2 Maven Site
+Part 2. Maven Site
 ### In what sections of the pom.xml do you see this customization?
 This is what I added to the pom.xml file
-	 <reporting>
-	<plugins> 
-	<plugin>
-	      <groupId>org.apache.maven.plugins</groupId>
-	        <artifactId>maven-project-info-reports-plugin</artifactId>
-	        <version>2.7</version>
-	 </plugin>
-	 
-  <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-checkstyle-plugin</artifactId>
-        <version>3.0.0</version>
-		<reportSets>
-			<reportSet>
-				<reports>
-				  <report>checkstyle</report>
-				</reports>
-			</reportSet>
-		</reportSets>
-      </plugin>
-</plugins>
+*<reporting>
+* <plugins> 
+* 	<plugin>
+* 	      <groupId>org.apache.maven.plugins</groupId>
+* 	        <artifactId>maven-project-info-reports-plugin</artifactId>
+* 	        <version>2.7</version>
+* 	 </plugin>
+* 	 
+*        <plugin>
+*         <groupId>org.apache.maven.plugins</groupId>
+*         <artifactId>maven-checkstyle-plugin</artifactId>
+*         <version>3.0.0</version>
+* 		<reportSets>
+* 			<reportSet>
+* 				<reports>
+* 				  <report>checkstyle</report>
+* 				</reports>
+* 			</reportSet>
+* 		</reportSets>
+*       </plugin>
+* </plugins>
 
-	</reporting>
+* </reporting>
 
 ### Note the sections of the site
 Project Information
@@ -88,6 +88,8 @@ Checkstyle Reports
 edu/studio/sample/ConsoleApp.java
 Severity	Category	Rule	Message	Line
  Error	misc	NewlineAtEndOfFile	File does not end with a newline.
+
+Part 3.
 
 
 
