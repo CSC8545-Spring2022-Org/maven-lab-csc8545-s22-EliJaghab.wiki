@@ -7,52 +7,88 @@ The pom.xml file is located in the root folder
 
 # Checkstyle Goals:
 ### checkstyle:checkstyle with false for failOnViolation
-- 3 errors reported - build success
-### checkstyle:check with false for failOnViolation
-- 3 errors reported 
-[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[27,22] (blocks) EmptyBlock: Must have at least one statement.
-[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[30,14] (blocks) EmptyBlock: Must have at least one statement.
-[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[37,9] (coding) EmptyStatement: Empty statement.
-- build success
-
-### checkstyle:checkstyle with true for failOnViolation
-[INFO] --- maven-checkstyle-plugin:3.0.0:checkstyle (default-cli) @ advanced-maven-demo ---
-[INFO] Starting audit...
-[ERROR] /Users/eliasjaghab/Desktop/Software Studio/advanced-maven-demo-8545s22/src/main/java/edu/studio/sample/ConsoleApp.java:27:22: Must have at least one statement. [EmptyBlock]
-[ERROR] /Users/eliasjaghab/Desktop/Software Studio/advanced-maven-demo-8545s22/src/main/java/edu/studio/sample/ConsoleApp.java:30:14: Must have at least one statement. [EmptyBlock]
-[ERROR] /Users/eliasjaghab/Desktop/Software Studio/advanced-maven-demo-8545s22/src/main/java/edu/studio/sample/ConsoleApp.java:37:9: Empty statement. [EmptyStatement]
-Audit done.
-[INFO] There are 3 errors reported by Checkstyle 6.18 with /Users/eliasjaghab/Desktop/Software Studio/advanced-maven-demo-8545s22/src/main/resources/checkstyle-config-studio.xml ruleset.
+[INFO] There is 1 error reported by Checkstyle 6.18 with /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/src/main/resources/checkstyle-config-studio.xml ruleset.
+[WARNING] Unable to locate Source XRef to link to - DISABLED
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
+### checkstyle:check with false for failOnViolation
+[INFO] There is 1 error reported by Checkstyle 6.18 with /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/src/main/resources/checkstyle-config-studio.xml ruleset.
+[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[0] (misc) NewlineAtEndOfFile: File does not end with a newline.
+[WARNING] checkstyle:check violations detected but failOnViolation set to false
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+
+
+### checkstyle:checkstyle with true for failOnViolation
+[INFO] There is 1 error reported by Checkstyle 6.18 with /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/src/main/resources/checkstyle-config-studio.xml ruleset.
+[WARNING] Unable to locate Source XRef to link to - DISABLED
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+
+Produced a violation report in the /target folder
+
 ### checkstyle:check with true for failOnViolation
-[INFO] There are 3 errors reported by Checkstyle 6.18 with /Users/eliasjaghab/Desktop/Software Studio/advanced-maven-demo-8545s22/src/main/resources/checkstyle-config-studio.xml ruleset.
-[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[27,22] (blocks) EmptyBlock: Must have at least one statement.
-[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[30,14] (blocks) EmptyBlock: Must have at least one statement.
-[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[37,9] (coding) EmptyStatement: Empty statement.
+[INFO] There is 1 error reported by Checkstyle 6.18 with /Users/eliasjaghab/Desktop/Software Studio/github-repos/maven-lab-csc8545-s22-EliJaghab/src/main/resources/checkstyle-config-studio.xml ruleset.
+[ERROR] src/main/java/edu/studio/sample/ConsoleApp.java:[0] (misc) NewlineAtEndOfFile: File does not end with a newline.
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD FAILURE
-[INFO] ------------------------------------------------------------------------
-[INFO] Total time:  1.012 s
-[INFO] Finished at: 2022-03-21T20:44:10-04:00
-[INFO] ------------------------------------------------------------------------
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-checkstyle-plugin:3.0.0:check (default-cli) on project advanced-maven-demo: You have 3 Checkstyle violations. -> [Help 1]
-[ERROR] 
-[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
-[ERROR] Re-run Maven using the -X switch to enable full debug logging.
-[ERROR] 
-[ERROR] For more information about the errors and possible solutions, please read the following articles:
-[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
 
 ### What is the difference?
-Running checkstyle:check failed when setting failOnViolation set to true
-### Where are the results stored?
+All builds were successful except for checkstyle:check with true. 
+Checkstyle:checkstyle with true produced a violation report in the target folder. 
 
-# I dont see them?
+### Where are the results stored?
+The results are stored in the target folder
 
 # Part 2 Maven Site
 ### In what sections of the pom.xml do you see this customization?
-The reporting element is around the plugin section inside the project tags
+This is what I added to the pom.xml file
+	 <reporting>
+	<plugins> 
+	<plugin>
+	      <groupId>org.apache.maven.plugins</groupId>
+	        <artifactId>maven-project-info-reports-plugin</artifactId>
+	        <version>2.7</version>
+	 </plugin>
+	 
+  <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-checkstyle-plugin</artifactId>
+        <version>3.0.0</version>
+		<reportSets>
+			<reportSet>
+				<reports>
+				  <report>checkstyle</report>
+				</reports>
+			</reportSet>
+		</reportSets>
+      </plugin>
+</plugins>
+
+	</reporting>
+
+### Note the sections of the site
+Project Information
+About
+Plugin Management
+Distribution Management
+Dependency Information
+Source Repository
+Mailing Lists
+Issue Tracking
+Continuous Integration
+Project Plugins
+Project License
+Project Team
+Project Summary
+Dependencies
+Project Reports
+### Project Reports
+Checkstyle Reports
+edu/studio/sample/ConsoleApp.java
+Severity	Category	Rule	Message	Line
+ Error	misc	NewlineAtEndOfFile	File does not end with a newline.
+
 
 
 
