@@ -1,0 +1,1 @@
+I was initially not able to get the build to work because I had to make the Github Repo public. The other problem that I ran into was that my work computer has a different version of Java than Eclipse. I had this same issue in running the c2c jar file. To fix this, I ran the jar file from the Eclipse terminal. 
